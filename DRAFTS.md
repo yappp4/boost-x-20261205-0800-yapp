@@ -31,15 +31,16 @@ place until the results are out. Deadline: 15:00 WIB 6 Dec 2026.
   the real competitive advantage. @makefunai
   makefun-meadow-fox-postcard"
 
-## #3 — TO POST (code 2: makefun-snowman-journal-valley)
+## #3 — ALREADY POSTED 13:20 WIB (code 2: makefun-snowman-journal-valley)
 
-- Quote make.fun: https://x.com/makefunai/status/2129404466310820254
+- Derr's post: https://x.com/yap2moon/status/2129461046499041668
+- Quotes make.fun: https://x.com/makefunai/status/2129404466310820254
   ("Speaking of getting found, bring the most people to the bounties you
   make on https://make.fun and earn USDC")
-- Draft text, exactly (212 characters, post as one paragraph):
-  "Turn your own bounty into a growth engine: post it on make.fun, share it
-  everywhere, and every builder it pulls in pays you back in USDC.
-  Distribution is the product now. @makefunai
+- Posted text (verified live via FxTwitter; Derr wrote his own words,
+  superseding the draft below):
+  "Speaking of getting discovered, drive the most traffic to the bounties
+  you create on https://make.fun and earn USDC. @makefunai
   makefun-snowman-journal-valley"
 
 ## #4 — TO POST (code 3: makefun-pickle-rabbit-pumpkin)
@@ -54,9 +55,11 @@ place until the results are out. Deadline: 15:00 WIB 6 Dec 2026.
   and the persistence are still yours. @makefunai
   makefun-pickle-rabbit-pumpkin"
 
-## After posting #3 and #4
+## After posting #4
 
-Replace the two placeholder addresses in POSTS.json with the real
-https://x.com/yap2moon/status/<id> addresses, in the same order, then
-submit. Do NOT submit with placeholders: the house refuses an entry
-naming a post it cannot read.
+Replace the last placeholder address in POSTS.json with the real
+https://x.com/yap2moon/status/<id> address, then submit. Do NOT submit
+with a placeholder: the house refuses an entry naming a post it cannot
+read. Also make sure @yap2moon has LIKED all four make.fun posts above,
+from the same account, before submit — the house refuses an entry naming
+a post whose make.fun post the account has not liked.
