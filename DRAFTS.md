@@ -1,0 +1,62 @@
+# Boost-X Daily 20261205-0800 — post drafts for @yap2moon
+
+Derr posts each one as a QUOTE of the make.fun post named (X: Repost, then
+Quote), from @yap2moon, and LIKES each make.fun post from the same account
+before submit. Keep the posts up, the account public, and the likes in
+place until the results are out. Deadline: 15:00 WIB 6 Dec 2026.
+
+## #1 — ALREADY POSTED 13:17 WIB (code 0: makefun-wreath-pudding-lion)
+
+- Derr's post: https://x.com/yap2moon/status/2129460161668665352
+- Quotes make.fun: https://x.com/makefunai/status/2129456077582573882
+  ("MADE WITH AI: University of Oregon student Cedric Roberge vibe coded
+  GLP-1 tracker Pep AI, $50K in its first 7 weeks")
+- Posted text (verified live via FxTwitter):
+  "Crazy how fast you can turn an idea into a real business with AI.
+  One student, a clear problem, and the right tools.
+  $50K in just 7 weeks. The barrier to building and launching software has
+  never been lower. @makefunai
+  makefun-wreath-pudding-lion"
+
+## #2 — ALREADY POSTED 13:19 WIB (code 1: makefun-meadow-fox-postcard)
+
+- Derr's post: https://x.com/yap2moon/status/2129460606407516187
+- Quotes make.fun: https://x.com/makefunai/status/2129404083966726554
+  ("MADE WITH AI: Jacky Chou built LocalRank with Cursor, over $757K")
+- Posted text (verified live via FxTwitter):
+  "Crazy what you can build with AI today.
+  Downloaded Cursor just 3 weeks before launch, built a SaaS that
+  generated over $757K.
+  The barrier to building software is getting lower. Execution is becoming
+  the real competitive advantage. @makefunai
+  makefun-meadow-fox-postcard"
+
+## #3 — TO POST (code 2: makefun-snowman-journal-valley)
+
+- Quote make.fun: https://x.com/makefunai/status/2129404466310820254
+  ("Speaking of getting found, bring the most people to the bounties you
+  make on https://make.fun and earn USDC")
+- Draft text, exactly (212 characters, post as one paragraph):
+  "Turn your own bounty into a growth engine: post it on make.fun, share it
+  everywhere, and every builder it pulls in pays you back in USDC.
+  Distribution is the product now. @makefunai
+  makefun-snowman-journal-valley"
+
+## #4 — TO POST (code 3: makefun-pickle-rabbit-pumpkin)
+
+- Quote make.fun: https://x.com/makefunai/status/2128995813766369486
+  ("MADE WITH AI: Jonny Miller had never coded. He rebuilt his anxiety app
+  Stateshift, now mostly made with Claude Code and Codex. He says it earns
+  about $15K/mo.")
+- Draft text, exactly (222 characters, post as one paragraph):
+  "Never wrote a line of code, rebuilt his anxiety app with AI, and now it
+  earns about $15K a month. The tools changed who gets to build — the idea
+  and the persistence are still yours. @makefunai
+  makefun-pickle-rabbit-pumpkin"
+
+## After posting #3 and #4
+
+Replace the two placeholder addresses in POSTS.json with the real
+https://x.com/yap2moon/status/<id> addresses, in the same order, then
+submit. Do NOT submit with placeholders: the house refuses an entry
+naming a post it cannot read.
