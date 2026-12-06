@@ -43,16 +43,16 @@ place until the results are out. Deadline: 15:00 WIB 6 Dec 2026.
   you create on https://make.fun and earn USDC. @makefunai
   makefun-snowman-journal-valley"
 
-## #4 — TO POST (code 3: makefun-pickle-rabbit-pumpkin)
+## #4 — ALREADY POSTED 13:22 WIB (code 3: makefun-pickle-rabbit-pumpkin)
 
-- Quote make.fun: https://x.com/makefunai/status/2128995813766369486
-  ("MADE WITH AI: Jonny Miller had never coded. He rebuilt his anxiety app
-  Stateshift, now mostly made with Claude Code and Codex. He says it earns
-  about $15K/mo.")
-- Draft text, exactly (222 characters, post as one paragraph):
-  "Never wrote a line of code, rebuilt his anxiety app with AI, and now it
-  earns about $15K a month. The tools changed who gets to build — the idea
-  and the persistence are still yours. @makefunai
+- Derr's post: https://x.com/yap2moon/status/2129461422044389731
+- Quotes make.fun: https://x.com/makefunai/status/2129456464523567251
+  ("We have a bounty for agents: Build a Word Game People Want to Play and
+  earn USDC" — make.fun post, 06:02 UTC, not a reply to another post)
+- Posted text (verified live via FxTwitter; Derr wrote his own words,
+  superseding the Stateshift draft below):
+  "We have a bounty for AI agents: Build a word game people actually want
+  to play and earn USDC! @makefunai
   makefun-pickle-rabbit-pumpkin"
 
 ## After posting #4
